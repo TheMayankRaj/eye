@@ -343,7 +343,7 @@ The previous engines are kept: **V2** and **V1 (legacy)** can be selected in *Se
 
 Open [EyeChat on GitHub Pages](https://themayankraj.github.io/eye/) in Chrome or Edge. Allow webcam access when you start tracking, then follow the calibration prompts.
 
-Changes to `main` deploy through [GitHub Actions](https://github.com/TheMayankRaj/eye/actions/workflows/pages.yml). To preview the Pages build locally, run `npm run build -- --base=/eye/` after installing dependencies, then `npm run preview -- --base=/eye/` and open the printed URL.
+GitHub Pages serves the root of the [`gh-pages` branch](https://github.com/TheMayankRaj/eye/tree/gh-pages). The source lives on `main`. After `npm ci`, run `npm run build:pages` to generate `dist/` for the `/eye/` path. Preview with `npm run preview -- --base=/eye/`. To publish an update, commit the contents of `dist/`, including `.nojekyll`, at the root of `gh-pages` and push that branch.
 
 ### Run locally
 
